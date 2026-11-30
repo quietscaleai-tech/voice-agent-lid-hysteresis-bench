@@ -1,0 +1,6 @@
+{
+  "name": "voice-agent-lid-hysteresis-bench",
+  "description": "Stateful language-ID hysteresis router and turn-taking/barge-in evaluation harness for real-time multilingual voice agents (EN/TR/AR).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
